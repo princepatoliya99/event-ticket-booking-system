@@ -67,4 +67,12 @@ Backend tests cover FR-001–FR-048, including: duplicate email/event code, tick
 Homepage hero + search, an event card in each state (few seats left / sold out / started), the Book modal with stepper and total price, the booking success state, My Bookings tabs, and the Admin Dashboard table.
 
 ## My AI Usage
-I used Muse AI (Meta's Muse assistant) to draft and build this project: the PRD and SRS from the assessment PDF, the TDD test list, and the backend and frontend code in small steps, which I reviewed, ran, and fixed myself. I used it to brainstorm the API structure, generate the first failing tests, and debug build/test failures. Using AI let me move faster on boilerplate and stay test-first, but I checked every endpoint and business rule against the PRD/SRS myself, ran the tests and the end-to-end flow, and I can explain each part, including the atomic seat decrement and the cancellation rules.
+I used Muse AI (Meta's Muse assistant) for this project.
+
+- I used it to make the plan for the assessment, and to draft the PRD and SRS from the assessment PDF.
+- I used it to make the TDD test list, and to build the backend and frontend code in small steps.
+- I used it to brainstorm the API structure and to generate the first failing tests.
+
+I ran the project myself, debugged the build and test failures myself, and tested it myself. I ran the backend tests, checked every endpoint and business rule against the PRD/SRS myself, and ran the full end-to-end flow myself — register, login, create an event, book tickets, and cancel a booking.
+
+Using AI helped me move faster on planning and boilerplate and stay test-first, but the running, debugging and testing were done by me, and I can explain each part in the interview — including the atomic seat decrement and the cancellation rules.
